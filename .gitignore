@@ -24,6 +24,7 @@ env/
 *.parquet
 *.xlsx
 /data_raw
+/training
 
 # Temporary files
 *.log
